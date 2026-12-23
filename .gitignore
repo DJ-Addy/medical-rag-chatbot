@@ -1,0 +1,27 @@
+# Source books: copyrighted, never commit them
+data/*
+!data/.gitkeep
+*.pdf
+
+# Vector index: index.pkl stores the full text of every chunk
+vectorstore/
+
+# Evaluation output (shows source file names) and private test questions
+*.csv
+eval_questions_private*.json
+
+# Screenshots of terminal runs (show source file names)
+screenshots/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Editor and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
